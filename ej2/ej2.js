@@ -42,7 +42,6 @@ const apps = ['Facebook', 'Netflix', 'Instagram', 'Snapchat', 'Twitter'];
 
 const myUlApps = document.createElement("ul");
 for (let i = 0; i < apps.length; i++) {
-        // guardamos cada tarea en la variable task recién creada
         const liApp = document.createElement("li");
         liApp.innerHTML=apps[i];
         myUlApps.appendChild(liApp);
